@@ -1,1 +1,39 @@
-
+{
+  "6-sinf": {
+    "Qadimgi dunyo tarixi": {
+      "1-bob": []
+    }
+  },
+  "7-sinf": {
+    "O'zbekiston tarixi": { "1-bob": [] },
+    "Jahon tarixi": { "1-bob": [] }
+  },
+  "8-sinf": {
+    "O'zbekiston tarixi": { "1-bob": [] },
+    "Jahon tarixi": {
+      "1-bob": [
+        {
+          "id": "8_jt_b1_q1",
+          "topic": "1-mavzu. Fransiyada markazlashgan davlatning tashkil topishi",
+          "difficulty": "easy",
+          "question": "Fransiyada markazlashish jarayoni qaysi sulola davrida boshlangan?",
+          "options": ["Kapetinglar", "Karolinglar", "Burbonlar", "Merovinglar"],
+          "answerIndex": 0,
+          "explanation": "Fransiyada qirol hokimiyatini kuchaytirish Kapetinglar sulolasi (Gugo Kapetdan boshlab) davrida boshlangan."
+        }
+      ]
+    }
+  },
+  "9-sinf": {
+    "O'zbekiston tarixi": { "1-bob": [] },
+    "Jahon tarixi": { "1-bob": [] }
+  },
+  "10-sinf": {
+    "O'zbekiston tarixi": { "1-bob": [] },
+    "Jahon tarixi": { "1-bob": [] }
+  },
+  "11-sinf": {
+    "O'zbekiston tarixi": { "1-bob": [] },
+    "Jahon tarixi": { "1-bob": [] }
+  }
+}
