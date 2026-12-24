@@ -1,6 +1,6 @@
 const tg = window.Telegram?.WebApp; const userGreeting = document.getElementById('user-greeting'); const mainButton = document.getElementById('main-button');
 
-if (tg) { tg.ready(); tg.expand(); }. { console.warn('Telegram WebApp is not available.'); if (userGreeting) { userGreeting.textContent = 'Salom, mehmon!'; } return; }
+if (tg) { tg.ready(); tg.expand();
 if (userGreeting) { userGreeting.textContent = 'Salom, mehmon!'; }
 
 const firstName = tg.initDataUnsafe?.user?.first_name; if (userGreeting) { userGreeting.textContent = firstName ? `Salom, ${firstName}!` : 'Salom, mehmon!'; }
